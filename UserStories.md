@@ -37,3 +37,26 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to my splash page.
       * So that I can easily log out to keep my information secure.
+
+### Viewing Restaurants
+* As a logged in user, I want to be able to see all the restaurants on the main page.
+
+### Creating Restaurants
+* As an unregistered and unauthorized user, I want to be able to access the sign up introductory page from the link on the splash page. From there, I will need to create a new account or login (registered) before I can access the multi-step form on another page, to begin the restaurant creating process.
+
+### Updating Restaurants
+* As a logged in and authorized user, I want to be able to update the restaurant on the restaurant page itself. 
+
+### Deleting Restaurants
+* As a logged in and authorized user, I want to be able to delete the restaurant on the restaurant page itself. 
+
+------------------------------------------------------------------------------------------------
+
+### Viewing Food-items
+* As a logged in user, I want to be able to see the restaurant pages of each restaurant listed on the main page
+### Creating Food-items
+* As a logged in and authorized user, I want to be able to create a new food-item for my restaurant on the restaurant page.
+### Updating Food-items
+* As a logged in and authorized user, I want to be able to update a food-item (next to each food item listed) for my restaurant on the restaurant page
+### Deleting Food-item
+* As a logged in and authorized user, I want to be able to delete a food-item (next to each food item listed) for my restaurant on the restaurant page
