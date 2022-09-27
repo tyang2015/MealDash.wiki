@@ -38,6 +38,8 @@
     * I can log out of my account and be redirected to my splash page.
       * So that I can easily log out to keep my information secure.
 
+------------------------------------------------------------------------------------------------
+
 ### Viewing Restaurants
 * As a logged in user, I want to be able to see all the restaurants on the main page.
 
