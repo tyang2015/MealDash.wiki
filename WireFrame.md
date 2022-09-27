@@ -23,6 +23,9 @@
 ### Main Page (GET restaurants - Feature #1)
 ![image](https://user-images.githubusercontent.com/32859211/192440990-4127d979-fd0c-4b73-8e31-f3808f27f5e4.png)
 
+### Splash Page (CREATE restaurant - Feature #1)
+
+
 #### Left dropdown menu (from navbar button)
 ![image](https://user-images.githubusercontent.com/32859211/192448654-e868460d-499d-448d-95d2-4e00f0320376.png)
 
@@ -40,8 +43,11 @@
 #### Bonus/Optional: Footer
 ![image](https://user-images.githubusercontent.com/32859211/192584857-c19c492c-a771-41b3-b776-a4a0dacd6aac.png)
 
+
 --------------------------------------------------------------------------------------------------
 ### Restaurant Page (CREATE order - Feature #3 BONUS - Multi-Page Form First Step )
 ![image](https://user-images.githubusercontent.com/32859211/192589304-ab50d38a-aca3-4477-aa32-03b51beaebc7.png)
 ### Restaurant Page (CREATE order - Feature #3 Bonus - Multi-Page Form Second Step)
 ![image](https://user-images.githubusercontent.com/32859211/192591980-62396880-e566-4304-8104-7327c5086b50.png)
+### Orders Page (GET orders - accessed from left dropdown from navbar)
+![image](https://user-images.githubusercontent.com/32859211/192595097-37d27a33-d4cf-4138-ba98-1e58bceb2a9b.png)
