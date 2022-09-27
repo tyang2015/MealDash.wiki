@@ -24,7 +24,7 @@
 ![image](https://user-images.githubusercontent.com/32859211/192440990-4127d979-fd0c-4b73-8e31-f3808f27f5e4.png)
 
 ### Restaurant Sign-up Page (CREATE restaurant - Feature #1 - linked from Splash Page)
-![image](https://user-images.githubusercontent.com/32859211/192600732-32576ba7-3a86-4ef2-8b86-e251352cf5ef.png)
+![image](https://user-images.githubusercontent.com/32859211/192601289-15ae6563-4e87-40b1-9a0c-773f7174ab79.png)
 
 
 #### Left dropdown menu (from navbar button)
