@@ -23,7 +23,8 @@
 ### Main Page (GET restaurants - Feature #1)
 ![image](https://user-images.githubusercontent.com/32859211/192440990-4127d979-fd0c-4b73-8e31-f3808f27f5e4.png)
 
-### Splash Page (CREATE restaurant - Feature #1)
+### Restaurant Sign-up Page (CREATE restaurant - Feature #1 - linked from Splash Page)
+![image](https://user-images.githubusercontent.com/32859211/192600732-32576ba7-3a86-4ef2-8b86-e251352cf5ef.png)
 
 
 #### Left dropdown menu (from navbar button)
