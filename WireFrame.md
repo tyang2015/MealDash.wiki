@@ -22,6 +22,6 @@
 ### Main Page
 ![image](https://user-images.githubusercontent.com/32859211/192440990-4127d979-fd0c-4b73-8e31-f3808f27f5e4.png)
 
-left dropdown menu (from nav button)
+#### Left dropdown menu (from nav button)
 ![image](https://user-images.githubusercontent.com/32859211/192448654-e868460d-499d-448d-95d2-4e00f0320376.png)
 
