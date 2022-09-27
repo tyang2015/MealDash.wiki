@@ -19,4 +19,6 @@
 #### bottom part
 ![image](https://user-images.githubusercontent.com/32859211/192437613-365c9d24-6604-48ff-afe9-d256aec3a085.png)
 
+### Main Page
+![image](https://user-images.githubusercontent.com/32859211/192440267-0b7cd2bd-9bae-4c89-a0c6-d168b31a0bb6.png)
 
