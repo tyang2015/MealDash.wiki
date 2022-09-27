@@ -1,5 +1,12 @@
 ## Wireframes
 ### Styling Choices
-Font Family: 
+*Font Family: DD-TTNorms, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol"
+*Buttons
+** Font Color: #D91400
+** Background Color: white
 
-![image](https://user-images.githubusercontent.com/32859211/192430305-f172ac95-7012-4064-ae73-0f7d1c710bdb.png)
+### Sign-up Page
+![image](https://user-images.githubusercontent.com/32859211/192432523-7c1232d5-3fbb-4699-8b06-47c23ffbd049.png)
+
+
+
