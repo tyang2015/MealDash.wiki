@@ -11,6 +11,12 @@
 ### Login Page
 ![image](https://user-images.githubusercontent.com/32859211/192433677-cd67cae5-7500-4cd3-be08-83516e9e2ccc.png)
 
-## Splash Page
+### Splash Page
+#### top part
 ![image](https://user-images.githubusercontent.com/32859211/192435905-6bcd9541-47c8-4ad6-a1a5-1e1e7282093c.png)
+#### middle part
+![image](https://user-images.githubusercontent.com/32859211/192437100-60b0f43b-663f-46c6-84b7-33c854584c2c.png)
+#### fourth part
+![image](https://user-images.githubusercontent.com/32859211/192437613-365c9d24-6604-48ff-afe9-d256aec3a085.png)
+
 
