@@ -20,7 +20,7 @@
 ![image](https://user-images.githubusercontent.com/32859211/192437613-365c9d24-6604-48ff-afe9-d256aec3a085.png)
 
 -------------------------------------------------------------------------------
-### Main Page (GET restaurants)
+### Main Page (GET restaurants - Feature #1)
 ![image](https://user-images.githubusercontent.com/32859211/192440990-4127d979-fd0c-4b73-8e31-f3808f27f5e4.png)
 
 #### Left dropdown menu (from navbar button)
@@ -32,7 +32,7 @@
 #### Right sliding page (from restaurant page, when empty cart)
 ![image](https://user-images.githubusercontent.com/32859211/192568414-297941e8-f873-469c-a204-1306ce1c1ec0.png)
 
-### Restaurant Page (GET food items)
+### Restaurant Page (GET food items - Feature #2)
 #### Top Part
 ![image](https://user-images.githubusercontent.com/32859211/192574523-fb700e82-5236-4ff5-8bf2-471ade6c940a.png)
 #### Middle / Bottom Part
@@ -40,6 +40,7 @@
 #### Bonus/Optional: Footer
 ![image](https://user-images.githubusercontent.com/32859211/192584857-c19c492c-a771-41b3-b776-a4a0dacd6aac.png)
 
-![image](https://user-images.githubusercontent.com/32859211/192587617-17041be4-eec5-45d5-b927-12b16f893db3.png)
-![image](https://user-images.githubusercontent.com/32859211/192589113-7547dde6-be97-460a-add2-6febe5e6e8a5.png)
+--------------------------------------------------------------------------------------------------
+### Restaurant Page (CREATE order - Feature #3 BONUS )
+![image](https://user-images.githubusercontent.com/32859211/192589304-ab50d38a-aca3-4477-aa32-03b51beaebc7.png)
 
