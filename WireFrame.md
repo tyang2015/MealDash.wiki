@@ -35,8 +35,8 @@
 ### Restaurant Sign-up Form Page (Step 2 of Multi-Step Form) BOTTOM PART
 ![image](https://user-images.githubusercontent.com/32859211/192605293-fbab8133-f951-49a3-a8a6-dfec4cc27715.png)
 
-### Restaurant Sign-up Form Page (Step 3 of Multi-Step Form - Hours input) 
-![Create-Restaurant-Step-3](https://user-images.githubusercontent.com/32859211/192607500-926358d7-5202-421d-be6b-f21632a8673e.png)
+### Restaurant Sign-up Form Page (Step 3 of Multi-Step Form - Hours input) ADD price range input
+![Create-Restaurant-Step-3](https://user-images.githubusercontent.com/32859211/192611205-def6228b-b2f9-46bb-8220-142a123b0854.png)
 
 ### Restaurant Sign-up Form Page (Step 4 of Multi-Step Form - Bank Account Info input) TOP PART
 ![image](https://user-images.githubusercontent.com/32859211/192608162-1730c4e0-8581-4f80-884c-9f46ba8da5f7.png)
