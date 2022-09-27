@@ -29,11 +29,21 @@
 ### Restaurant Sign-up Form Page (Step 1 of Multi-Step Form)
 ![image](https://user-images.githubusercontent.com/32859211/192604076-2799c424-136d-4f8c-a0c4-08ac422ee1a1.png)
 
-### Restaurant Sign-up Form Page (Step 2 of Multi-Step Form) TOP PART
+### Restaurant Sign-up Form Page (Step 2 of Multi-Step Form - address inputs) TOP PART
 ![image](https://user-images.githubusercontent.com/32859211/192605018-acc2e692-740d-476e-b84a-03f5433687d3.png)
 
 ### Restaurant Sign-up Form Page (Step 2 of Multi-Step Form) BOTTOM PART
 ![image](https://user-images.githubusercontent.com/32859211/192605293-fbab8133-f951-49a3-a8a6-dfec4cc27715.png)
+
+### Restaurant Sign-up Form Page (Step 3 of Multi-Step Form - Hours input) 
+![Create-Restaurant-Step-3](https://user-images.githubusercontent.com/32859211/192607500-926358d7-5202-421d-be6b-f21632a8673e.png)
+
+### Restaurant Sign-up Form Page (Step 4 of Multi-Step Form - Bank Account Info input) TOP PART
+![image](https://user-images.githubusercontent.com/32859211/192608162-1730c4e0-8581-4f80-884c-9f46ba8da5f7.png)
+
+### Restaurant Sign-up Form Page (Step 4 of Multi-Step Form - Bank Account Info input) BOTTOM PART
+<img width="462" alt="image" src="https://user-images.githubusercontent.com/32859211/192608793-13565436-922e-41a4-90e6-9cad5d5863f4.png">
+
 
 
 #### Left dropdown menu (from navbar button)
@@ -60,6 +70,6 @@
 ### Restaurant Page (CREATE order - Feature #3 Bonus - Multi-Page Form Second Step)
 ![image](https://user-images.githubusercontent.com/32859211/192591980-62396880-e566-4304-8104-7327c5086b50.png)
 ### Orders Page (GET orders - accessed from left dropdown from navbar)
-![image](https://user-images.githubusercontent.com/32859211/192595097-37d27a33-d4cf-4138-ba98-1e58bceb2a9b.png)
+![image](https://user-images.githubusercontent.com/32859211/192607042-8b537475-d97e-4ca4-b039-68126aec5288.png)
 
 
