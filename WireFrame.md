@@ -26,6 +26,13 @@
 #### Left dropdown menu (from navbar button)
 ![image](https://user-images.githubusercontent.com/32859211/192448654-e868460d-499d-448d-95d2-4e00f0320376.png)
 
-#### Right dropdown menu (from navbar button)
-![image](https://user-images.githubusercontent.com/32859211/192451655-2c3fecfd-f12c-4238-b1ae-779dfe7da4b8.png)
+#### Right sliding pane (from cart button toggled on main-page; always display on restaurant page)
+![Right-pane (not dropdown)](https://user-images.githubusercontent.com/32859211/192566246-d4ed0733-5657-4092-8c29-563c196f61d9.png)
+
+#### Right sliding page (from restaurant page, when empty cart)
+![image](https://user-images.githubusercontent.com/32859211/192568414-297941e8-f873-469c-a204-1306ce1c1ec0.png)
+
+### Restaurant Page 
+![image](https://user-images.githubusercontent.com/32859211/192574523-fb700e82-5236-4ff5-8bf2-471ade6c940a.png)
+
 
