@@ -1,1 +1,1 @@
-![mealdash-db-schema](https://github.com/tyang2015/MealDash/blob/main/doordash-db-schema-v1.png)
+![mealdash-db-schema](https://github.com/tyang2015/MealDash/blob/master/doordash-db-schema-v1.png)
