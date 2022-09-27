@@ -33,6 +33,9 @@
 ![image](https://user-images.githubusercontent.com/32859211/192568414-297941e8-f873-469c-a204-1306ce1c1ec0.png)
 
 ### Restaurant Page 
+#### Top Part
 ![image](https://user-images.githubusercontent.com/32859211/192574523-fb700e82-5236-4ff5-8bf2-471ade6c940a.png)
-
+#### Middle / Bottom Part
+![image](https://user-images.githubusercontent.com/32859211/192582946-225d99f8-934a-4f35-bba8-4dd7d6d952fc.png)
+#### Bonus/Optional: Footer
 
