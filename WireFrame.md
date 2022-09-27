@@ -41,6 +41,7 @@
 ![image](https://user-images.githubusercontent.com/32859211/192584857-c19c492c-a771-41b3-b776-a4a0dacd6aac.png)
 
 --------------------------------------------------------------------------------------------------
-### Restaurant Page (CREATE order - Feature #3 BONUS )
+### Restaurant Page (CREATE order - Feature #3 BONUS - Multi-Page Form First Step )
 ![image](https://user-images.githubusercontent.com/32859211/192589304-ab50d38a-aca3-4477-aa32-03b51beaebc7.png)
-
+### Restaurant Page (CREATE order - Feature #3 Bonus - Multi-Page Form Second Step)
+![image](https://user-images.githubusercontent.com/32859211/192591980-62396880-e566-4304-8104-7327c5086b50.png)
