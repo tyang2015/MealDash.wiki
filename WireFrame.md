@@ -23,8 +23,17 @@
 ### Main Page (GET restaurants - Feature #1)
 ![image](https://user-images.githubusercontent.com/32859211/192440990-4127d979-fd0c-4b73-8e31-f3808f27f5e4.png)
 
-### Restaurant Sign-up Page (CREATE restaurant - Feature #1 - linked from Splash Page)
+### Restaurant Sign-up Intro Page (CREATE restaurant - Feature #1 - linked from Splash Page)
 ![image](https://user-images.githubusercontent.com/32859211/192601289-15ae6563-4e87-40b1-9a0c-773f7174ab79.png)
+
+### Restaurant Sign-up Form Page (Step 1 of Multi-Step Form)
+![image](https://user-images.githubusercontent.com/32859211/192604076-2799c424-136d-4f8c-a0c4-08ac422ee1a1.png)
+
+### Restaurant Sign-up Form Page (Step 2 of Multi-Step Form) TOP PART
+![image](https://user-images.githubusercontent.com/32859211/192605018-acc2e692-740d-476e-b84a-03f5433687d3.png)
+
+### Restaurant Sign-up Form Page (Step 2 of Multi-Step Form) BOTTOM PART
+![image](https://user-images.githubusercontent.com/32859211/192605293-fbab8133-f951-49a3-a8a6-dfec4cc27715.png)
 
 
 #### Left dropdown menu (from navbar button)
@@ -52,3 +61,5 @@
 ![image](https://user-images.githubusercontent.com/32859211/192591980-62396880-e566-4304-8104-7327c5086b50.png)
 ### Orders Page (GET orders - accessed from left dropdown from navbar)
 ![image](https://user-images.githubusercontent.com/32859211/192595097-37d27a33-d4cf-4138-ba98-1e58bceb2a9b.png)
+
+
